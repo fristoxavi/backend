@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l d:/foamy/frontend/src/pages/*.jsx)",
+      "Bash(timeout 10 npx vite --port 3000)"
+    ]
+  }
+}
